@@ -1,0 +1,26 @@
+//fun-facts-bot КОД2. C ВАРИАНТАМИ ЗАБАВНЫХ ФАКТОВ.
+
+console.log("Hello! I'm your coding fun fact guide!");
+
+let botName = "Butty";
+let botLocation = "Miass";
+let favoriteLanguage = "JavaScript";
+
+let all1 = "My name is " + botName + " and I live on " + botLocation + '.';
+console.log(all1);
+
+console.log("My favorite programming language is " + favoriteLanguage + ".");
+
+let codingFact = "Did you know? In " + favoriteLanguage + ", [] + [] gives an empty string—it's full of quirky surprises!";
+// Выводим результат в консоль
+console.log(codingFact);
+
+// Переприсваиваем codingFact — теперь это новый факт про любимый язык
+codingFact = "Fun fact: in " + favoriteLanguage + ", the expression typeof null returns 'object'—a famous historical quirk!";
+console.log(codingFact);
+
+// Переприсваиваем codingFact — теперь это третий забавный факт
+codingFact = "Another fun fact: in " + favoriteLanguage + ", you can declare a function with the same name multiple times—the last one wins!";
+console.log(codingFact);
+
+console.log( "It was fun sharing these facts with you. Goodbye! - " + botName + " from " + botLocation + "." );
