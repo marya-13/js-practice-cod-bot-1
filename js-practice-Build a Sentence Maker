@@ -1,0 +1,24 @@
+// js-practice Две истории 
+let adjective = 'large';
+let noun = 'dinosaur';
+let verb = 'go';
+let place = 'mountain';
+let adjective2 = 'big';
+let noun2 = 'man';
+
+let firstStory = "Once upon a time, there was a(n) " + adjective + " " + noun + " who loved to eat " + noun2 + ". The " + noun + " lived in a " + place + " and had " + adjective2 + " nostrils that blew fire when it was " + verb + '.';
+
+console.log( "First story: " + firstStory);
+
+//Вторая история
+
+adjective = 'soft';
+noun = 'cat';
+verb = 'want eating';
+place = 'bed';
+adjective2 = 'red';
+noun2 = 'fish';
+
+let secondStory = "Once upon a time, there was a(n) " + adjective + " " + noun + " who loved to eat " + noun2 + ". The " + noun + " lived in a " + place + " and had " + adjective2 +  " nostrils that blew fire when it was " + verb + '.';
+
+console.log( "Second story: " + secondStory);
