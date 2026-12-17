@@ -1,0 +1,28 @@
+//Создаем предсказателя судьбы. Отработка If,else;Math;===
+// Инициализируем пять переменных с предсказаниями
+const fortune1 = "Сегодня удача будет на вашей стороне!";
+const fortune2 = "Вас ждёт приятный сюрприз от близкого человека.";
+const fortune3 = "День подойдёт для важных решений — доверяйте интуиции.";
+const fortune4 = "Новые возможности уже на пороге — будьте внимательны.";
+const fortune5 = "Спокойствие и терпение принесут свои плоды.";
+
+// Выбираем случайное число от 1 до 5 включительно
+const randomNumber = Math.floor(Math.random() * 5) + 1;
+
+// Создаём переменную selectedFortune и присваиваем ей нужное значение
+let selectedFortune;
+
+if (randomNumber === 1) {
+  selectedFortune = fortune1;
+} else if (randomNumber === 2) {
+  selectedFortune = fortune2;
+} else if (randomNumber === 3) {
+  selectedFortune = fortune3;
+} else if (randomNumber === 4) {
+  selectedFortune = fortune4;
+} else {
+  selectedFortune = fortune5;
+}
+
+// Выводим выбранное предсказание в консоль
+console.log(selectedFortune);
