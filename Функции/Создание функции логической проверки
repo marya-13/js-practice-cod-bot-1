@@ -1,0 +1,13 @@
+// Создание функции логической проверки
+
+function booWho(bool) {
+  return typeof bool === 'boolean';
+}
+
+booWho(true);                 // true
+booWho(false);                // true
+booWho(new Boolean(true));    // false (объект, а не примитив)
+booWho('true');                // false
+booWho(1);                    // false
+booWho(null);                  // false
+booWho(undefined);            // false
