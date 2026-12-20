@@ -32,3 +32,11 @@ console.log(carLoanMsg);
 console.log(noLoanMsg);
 
 //Проект по проверке кредитоспособности готов!
+
+//Создание конвертера из градусов Цельсия в градусы Фаренгейта
+
+function convertCtoF(celsius) {
+  return celsius * (9/5) + 32;
+}
+console.log(convertCtoF(0));
+
