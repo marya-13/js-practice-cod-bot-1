@@ -11,3 +11,18 @@ booWho('true');                // false
 booWho(1);                    // false
 booWho(null);                  // false
 booWho(undefined);            // false
+
+//Создание маскировщика электронной почты
+
+function maskEmail(email) {
+  const atIndex = email.indexOf("@");
+  const username = email.slice(0, atIndex);
+  const domain = email.slice(atIndex);
+
+  const maskedName =    username[0] +
+    "*".repeat(username.length - 2) +    username[username.length - 1];
+    return maskedName + domain;
+}
+
+const email = "apple.pie@example.com";
+console.log(maskEmail(email));
